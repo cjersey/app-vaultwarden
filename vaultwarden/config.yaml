@@ -1,7 +1,7 @@
 ---
 name: Vaultwarden
 # Switching app version to use the same version as Vault warden.
-version: 1.37.5
+version: 1.38.0
 slug: bitwarden
 description: Open source password management solution (Cjersey Fork)
 url: https://github.com/hassio-addons/app-vaultwarden
